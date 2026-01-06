@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-groq
+pydantic
+pypdf
+bs4
+langchain-huggingface
+huggingface-hub
+transformers
+sentence-transformers
+chromadb
+langchain-chroma
+faiss-cpu
+wikipedia
+streamlit
